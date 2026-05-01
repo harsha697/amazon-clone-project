@@ -1,0 +1,247 @@
+/* RESET */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* 🔝 TOP HEADER */
+.navbar-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #131921;
+  color: white;
+  padding: 6px 18px;
+  gap: 14px;
+}
+
+/* LEFT GROUP (logo + location) */
+.navbar-top > .logo,
+.navbar-top > .location {
+  flex-shrink: 0;
+}
+
+/* LOGO */
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #ff9900;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+}
+
+/* LOCATION */
+.location {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.location div {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+/* TEXT STYLES */
+.small-text {
+  font-size: 11px;
+  color: #ccc;
+}
+
+.bold-text {
+  font-size: 13px;
+  font-weight: 600;
+  color: white;
+}
+
+/* 🔍 SEARCH BAR */
+.search-bar {
+  display: flex;
+  flex: 1;
+  max-width: 750px;
+  height: 38px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 0 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-bar button {
+  background-color: #febd69;
+  border: none;
+  padding: 0 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-bar button:hover {
+  background-color: #f3a847;
+}
+
+/* RIGHT SECTION */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+/* LANGUAGE */
+.language {
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* ACCOUNT */
+.account {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  line-height: 1.2;
+}
+
+/* DROPDOWN */
+.dropdown {
+  position: absolute;
+  top: 45px;
+  left: 0;
+  background: white;
+  color: black;
+  padding: 10px;
+  min-width: 180px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 4px;
+  z-index: 100;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.dropdown a,
+.dropdown button {
+  padding: 8px;
+  font-size: 14px;
+  text-align: left;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.dropdown a:hover,
+.dropdown button:hover {
+  background-color: #f3f3f3;
+}
+
+/* ORDERS */
+.orders {
+  display: flex;
+  flex-direction: column;
+  color: white;
+  text-decoration: none;
+  line-height: 1.2;
+}
+
+/* CART */
+.cart {
+  position: relative;
+  font-size: 22px;
+  color: white;
+  cursor: pointer;
+}
+
+.cart-count {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  background: #f08804;
+  color: black;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+/* 🔽 BOTTOM HEADER */
+.navbar-bottom {
+  display: flex;
+  align-items: center;
+  background-color: #232f3e;
+  color: white;
+  padding: 8px 18px;
+  gap: 20px;
+}
+
+/* CATEGORIES */
+.categories {
+  position: relative;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* CATEGORY DROPDOWN */
+.categories-menu {
+  position: absolute;
+  top: 35px;
+  left: 0;
+  background: white;
+  color: black;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  min-width: 200px;
+  border-radius: 4px;
+  z-index: 100;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.categories-menu a {
+  padding: 8px;
+  text-decoration: none;
+  color: black;
+  font-size: 14px;
+}
+
+.categories-menu a:hover {
+  background-color: #f3f3f3;
+}
+
+/* NAV LINKS */
+.nav-links {
+  display: flex;
+  gap: 18px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* 🔥 HOVER EFFECTS (Amazon feel) */
+.logo:hover,
+.location:hover,
+.account:hover,
+.orders:hover,
+.cart:hover,
+.language:hover,
+.categories:hover {
+  outline: 1px solid white;
+  padding: 2px;
+}
